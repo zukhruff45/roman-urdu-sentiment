@@ -4,10 +4,9 @@ Uses exactly the same cleaned data and 80/20 split as the baselines, so the
 numbers are directly comparable. Needs a GPU: run it on Google Colab
 (Runtime -> Change runtime type -> T4 GPU):
 
-    !git clone https://github.com/<your-username>/roman-urdu-sentiment.git
+    !git clone https://github.com/zukhruff45/roman-urdu-sentiment.git
     %cd roman-urdu-sentiment
-    !pip install -q transformers
-    !python -m src.finetune_transformer --model xlm-roberta-base
+    !python -m src.finetune_transformer --model xlm-roberta-base --epochs 6
 
 Writes results/transformer_<model>.json
 """
