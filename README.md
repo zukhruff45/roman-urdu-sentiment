@@ -108,6 +108,17 @@ python -m src.finetune_transformer --model xlm-roberta-base --epochs 6
 
 On a Colab T4 the 6-epoch run takes roughly 25–35 minutes.
 
+## Interactive demo
+
+`app.py` is a small [Gradio](https://www.gradio.app/) web page: type a Roman Urdu sentence and see the predicted sentiment, the score for each class and the text after cleaning. It uses the best classical model (it matches the transformer and runs on a CPU), trained on the same training split as the reported results.
+
+```bash
+pip install -r requirements.txt
+python app.py        # open http://127.0.0.1:7860
+```
+
+The same `app.py` runs unchanged as a free [Hugging Face Space](https://huggingface.co/spaces) (SDK: Gradio): upload `app.py`, `requirements.txt` and the `src/` folder.
+
 ## Project structure
 
 ```
@@ -115,6 +126,7 @@ src/data.py                  download, clean, fixed train/test split
 src/preprocess.py            basic cleaning and spelling normalisation
 src/train_baselines.py       18-config grid, CV, final test evaluation, plots
 src/finetune_transformer.py  XLM-R / mBERT fine-tuning on the same split
+app.py                       Gradio demo (local or Hugging Face Space)
 results/                     generated tables, metrics and figures
 ```
 
