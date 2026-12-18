@@ -1,0 +1,50 @@
+{
+  "best_config": {
+    "preprocessing": "normalized",
+    "features": "word+char",
+    "model": "LinearSVC"
+  },
+  "test_accuracy": 0.6575517505750064,
+  "test_macro_f1": 0.6498174477371985,
+  "per_class": {
+    "negative": {
+      "precision": 0.6148582600195504,
+      "recall": 0.600764087870105,
+      "f1-score": 0.6077294685990338,
+      "support": 1047.0
+    },
+    "neutral": {
+      "precision": 0.6886192952050838,
+      "recall": 0.7011764705882353,
+      "f1-score": 0.6948411541824541,
+      "support": 1700.0
+    },
+    "positive": {
+      "precision": 0.6488352027610008,
+      "recall": 0.6449399656946827,
+      "f1-score": 0.6468817204301075,
+      "support": 1166.0
+    },
+    "accuracy": 0.6575517505750064,
+    "macro avg": {
+      "precision": 0.650770919328545,
+      "recall": 0.6489601747176743,
+      "f1-score": 0.6498174477371985,
+      "support": 3913.0
+    },
+    "weighted avg": {
+      "precision": 0.6570281744207612,
+      "recall": 0.6575517505750064,
+      "f1-score": 0.6572417075785498,
+      "support": 3913.0
+    }
+  },
+  "n_train": 15650,
+  "n_test": 3913,
+  "label_distribution": {
+    "neutral": 8500,
+    "positive": 5827,
+    "negative": 5236
+  },
+  "n_raw_rows": 20229
+}
